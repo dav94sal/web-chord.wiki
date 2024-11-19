@@ -28,24 +28,31 @@
 
 * As an unregistered and unauthorized user, I would like an easy to find and clear button on both the `/signup` and `/login` pages to allow me to visit the site as a guest without signing up or logging in.
   * When I'm on either the `/signup` or `/login` pages:
-    * I can click on a Demo User button to log me in and allow me access as a normal user.
+    * I can click on a Demo User button to log me in and allow me access as an artist.
       * So that I can test the site's features and functionality without needing to stop and enter credentials.
 
 ### Log Out
 
 * As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
   * While on any page of the site:
-    * I can log out of my account and be redirected to a page displaying recent FauxTweets.
+    * I can log out of my account and be redirected to a page displaying artists.
       * So that I can easily log out to keep my information secure.
 
-## FauxTweets
+## Artists
 
-### Create FauxTweets
+### View all Artists
 
-* As a logged in user, I want to be able to post new FauxTweets.
-  * When I'm on the `/new-fauxtweet` page:
-    * I can write and submit a new FauxTweet.
-      * So that I can share my thoughts and memes with my friends.
+* As a logged in user, I want to be able to view a selection of artists.
+  * When I'm on the `/` page:
+    * I can view and select from a list of artists.
+      * So that I can browse for my favorite or new music.
+
+### View single Artist
+
+* As a logged in user, I want to be able to view an artists info.
+  * When I'm on the `/artists/:artistId` page:
+    * I can view artist info.
+      * So that I can find their music, upcoming shows, and merchandise.
 
 ### Viewing FauxTweets
 
