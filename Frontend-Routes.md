@@ -20,17 +20,15 @@ This page displays a signup form.
 
 ## `/`
 
-This page displays ten random artists, as well as a navigation bar with login/signup or logout buttons. Logged in users can favorite the artists on this page.
+This page displays ten random artists, as well as a navigation bar with login/signup or logout buttons.
 
 * `GET /`
-* `POST /fauxtweets/:id/fauxlikes`
-* `DELETE /fauxtweets/:id/fauxlikes`
 
-## `/fauxtweets`
+## `/artist/:artistid`
 
-This page displays a form with which a logged in user can craft a new FauxTweet, as well as a navigation bar with login/signup or logout buttons.
+This page displays a webpage for an artist, as well as a navigation bar with login/signup or logout buttons.
 
-* `POST /fauxtweets`
+* `GET /artist/:artistid`
 
 ## `/fauxtweets/:id`
 
