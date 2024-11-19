@@ -20,22 +20,39 @@ This page displays a signup form.
 
 ## `/`
 
-This page displays ten random artists, as well as a navigation bar with login/signup or logout buttons.
+This page displays all artists, as well as a navigation bar with login/signup or logout buttons.
 
-* `GET /`
+### Home page
 
-## `/artist/:artistid`
+* `GET /artists`
 
-This page displays a webpage for an artist, as well as a navigation bar with login/signup or logout buttons.
+## `/artists/:artistId`
 
-* `GET /artist/:artistid`
+This page displays a webpage for an artist with tour information, as well as a navigation bar with login/signup or logout buttons.
 
-## `/fauxtweets/:id`
+### Artists page
 
-This page displays individual FauxTweets with associated FauxComments and FauxLikes, as well as a navigation bar with login/signup or logout buttons.  If the logged in user owns the FauxTweet, this page also displays an update and delete button.  Logged in users can FauxLike the FauxTweet and FauxComments on this page, and can post FauxComments.  The logged in owners of those FauxComments can update or delete them.
+* `GET /artists/:artistId`
+* `GET /artists/:artistId/tours`
 
-* `GET /fauxtweets/:id`
-* `POST /fauxtweets/:id/fauxlikes`
-* `DELETE /fauxtweets/:id/fauxlikes`
-* `POST /fauxtweets/:id/fauxcomments`
-* `DELETE /fauxtweets/:id/fauxcomments`
+## `/artists/:artistId/merch`
+
+This page displays a list of an artists merchandise, as well as a navigation bar with login/signup or logout buttons.
+
+### Merch page
+
+* `GET /artists/:artistId/merch`
+
+## `/artists/:artistsId/manage-site`
+
+This page displays a logged in artists tour and merch information with options to create, edit, and delete, as well as a navigation bar with logout buttons.
+
+* `GET /artists/:artistId/merch`
+* `POST /artists/:artistId/merch`
+* `PATCH /artists/:artistId/merch`
+* `DELETE /artists/:artistId/merch`
+
+* `GET /artists/:artistId/tours`
+* `POST /artists/:artistId/tours`
+* `PATCH /artists/:artistId/tours`
+* `DELETE /artists/:artistId/tours`
