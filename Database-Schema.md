@@ -1,3 +1,3 @@
 # Database Schema
 
-![Web Chord db schema](https://i.ibb.co/xmVvv8K/Web-Chord-1.png)
+![Web Chord db schema](https://i.ibb.co/MSJWxWK/Web-Chord.png)
