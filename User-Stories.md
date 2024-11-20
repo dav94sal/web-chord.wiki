@@ -54,28 +54,64 @@
     * I can view artist info.
       * So that I can find their music, upcoming shows, and merchandise.
 
-### Create tour dates
+## Tours
 
-* As a logged in user, I want to be able to create new tour dates.
+### View Tours
+
+* As a user, I want to be able to view an artists tour dates.
+  * When I'm on the `/artists/:artistId` page:
+    * I can view a list of upcoming tour dates for a specific artist.
+      * So that I can find a show near me.
+
+## Merchandise
+
+### View Merchandise
+
+* As a user, I want to be able to view an artists merchandise and be directed to a shop.
+  * When I'm on the `/artists/:artistId/merch` page:
+    * I can view and select from a list of merchandise to purchase on an external site.
+      * So that I can support my favorite artists.
+
+## Manage Site
+
+### Create Tour Dates
+
+* As a logged in artist, I want to be able to create new tour dates.
   * When I'm on the `/manage-site` page:
-    * I can view the ten most recently posted FauxTweets.
-      * So that I can read and interact with the thoughts and memes of my friends.
+    * I can easily add new tour dates.
+      * So that I can update my fans when new shows are booked.
 
-* As a logged in _or_ logged out user, I want to be able to view a specific FauxTweet and its associated FauxComments and FauxLikes.
-  * When I'm on the `/fauxtweets/:id` page:
-    * I can view the content of the FauxTweet, as well as the associated FauxComments and FauxLikes.
-      * So that I can read and interact with the thoughts and memes of my friends, and add my own thoughts and memes in the FauxComments.
+### Update Tour Dates
 
-### Updating FauxTweets
+* As a logged in artist, I want to be able to edit my Tour Dates by clicking an Edit button associated with the Tour Date.
+  * When I'm on the `/manage-site` page:
+    * I can click "Edit" to make permanent changes to Tour Dates I have posted.
+      * So that I can fix any errors I make in my Tour Dates.
 
-* As a logged in user, I want to be able to edit my FauxTweets by clicking an Edit button associated with the FauxTweet anywhere that FauxTweet appears.
-  * When I'm on the `/fauxtweets`, `/fauxtweets/:id`, or `/users/:id/fauxtweets` pages:
-    * I can click "Edit" to make permanent changes to FauxTweets I have posted.
-      * So that I can fix any errors I make in my FauxTweets.
+### Deleting Tour Dates
 
-### Deleting FauxTweets
+* As a logged in artist, I want to be able to delete my Tour Dates by clicking a Delete button associated with the Tour Date.
+  * When I'm on the `/manage-site` page:
+    * I can click "Delete" to permanently delete a Tour Date I have posted.
+      * So if the show gets canceled, I can easily remove it.
 
-* As a logged in user, I want to be able to delete my FauxTweets by clicking a Delete button associated with the FauxTweet anywhere that FauxTweet appears.
-  * When I'm on the `/fauxtweets`, `/fauxtweets/:id`, or `/users/:id/fauxtweets` pages:
-    * I can click "Delete" to permanently delete a FauxTweet I have posted.
-      * So that when I realize I shouldn't have publicly said something, I can easily remove it.
+### Create Merchandise
+
+* As a logged in artist, I want to be able to add new merchandise to my page.
+  * When I'm on the `/manage-site` page:
+    * I can easily add new merchandise.
+      * So that I can provide new support opportunities.
+
+### Update Merchandise
+
+* As a logged in artist, I want to be able to edit my Merch by clicking an Edit button associated with the Merch.
+  * When I'm on the `/manage-site` page:
+    * I can click "Edit" to make permanent changes to Merch I have posted.
+      * So that I can adjust prices when needed.
+
+### Deleting Merchandise 
+
+* As a logged in artist, I want to be able to delete my Merch by clicking a Delete button associated with the Merch.
+  * When I'm on the `/manage-site` page:
+    * I can click "Delete" to permanently delete Merch I have posted.
+      * So if the Merch is out of commission, I can easily remove it.
