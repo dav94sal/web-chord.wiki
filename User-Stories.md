@@ -42,22 +42,22 @@
 
 ### View all Artists
 
-* As a logged in user, I want to be able to view a selection of artists.
+* As a user, I want to be able to view a selection of artists.
   * When I'm on the `/` page:
     * I can view and select from a list of artists.
-      * So that I can browse for my favorite or new music.
+      * So that I can browse for my favorite or new artists.
 
 ### View single Artist
 
-* As a logged in user, I want to be able to view an artists info.
+* As a user, I want to be able to view an artists info.
   * When I'm on the `/artists/:artistId` page:
     * I can view artist info.
       * So that I can find their music, upcoming shows, and merchandise.
 
-### Viewing FauxTweets
+### Create tour dates
 
-* As a logged in _or_ logged out user, I want to be able to view a selection of the most recent FauxTweets.
-  * When I'm on the `/fauxtweets` page:
+* As a logged in user, I want to be able to create new tour dates.
+  * When I'm on the `/manage-site` page:
     * I can view the ten most recently posted FauxTweets.
       * So that I can read and interact with the thoughts and memes of my friends.
 
