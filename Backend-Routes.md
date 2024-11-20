@@ -102,9 +102,11 @@ This web app uses the following API routes to dynamically update the page to cre
   * Response:
 
 ```python3
+{
   tourId: 4
   name: "Demo Tour",
   artistId: 1,
+}
 ```
 
 ### Edit Tour by Id
@@ -142,3 +144,138 @@ This web app uses the following API routes to dynamically update the page to cre
   ]
 ```
 
+### Delete A Tour
+
+* A logged in artist can delete their own tours
+
+  * `DELETE /api/tours/:tourId`
+  * Requires authentication / authorization
+  * Request:
+
+```python3
+{ tourId: 4 }
+```
+
+  * Response:
+
+```python3
+{ message: "Successfully deleted tour""
+```
+
+## Merch
+
+### All Merch
+
+* A user can view all of an artists merch
+
+  * `GET /api/artists/:artistId/merch`
+
+```python3
+{
+  merch: [
+    { 
+      name: "T-Shirt", 
+      price: 20, 
+      url: "feature coming soon" 
+      imgUrl: "tshirt.img"
+    },
+    { 
+      name: "Hoodie", 
+      price: 25, 
+      url: "feature coming soon",
+      imgUrl: "img.url"
+    },
+  [
+}
+```
+
+### One merch item
+
+* A user can view a single merch items details
+
+ * `GET /api/merch/:merchId`
+
+```python3
+{ 
+  name: "T-Shirt", 
+  price: 20, 
+  url: "feature coming soon" 
+  imgUrl: "tshirt.img"
+},
+```
+
+### Add Merch
+
+* A logged in artist can create new merch
+  
+  * `POST /api/merch/:merchId` 
+  * Requires authentication / authorization
+  * Request:
+
+```python3
+{
+  name: "Sweatpants",
+  url: "new.url,
+  imgUrl: "img.url",
+  artistId: 1
+}
+```
+
+  * Response:
+
+```python3
+{
+  id: 3
+  name: "Sweatpants",
+  url: "new.url,
+  imgUrl: "img.url",
+  artistId: 1
+}
+```
+
+### Edit Merch by Id
+
+* A logged in artist can edit existing merch
+  
+  * `POST /api/merch/:merchId` 
+  * Requires authentication / authorization
+  * Request:
+
+```python3
+{
+  name: "Sweatpants",
+  url: "new.url,
+  imgUrl: "img.url"
+  artistId: 1
+}
+```
+
+  * Response:
+
+```python3
+  {
+    id: 3,
+    name: "Sweatpants",
+    url: "new.url,
+    imgUrl: "img.url",
+    artistId: 1
+  }
+```
+
+### Delete Merch
+
+* A logged in artist can delete their own merch
+
+  * `DELETE /api/merch/:merchId`
+  * Requires authentication / authorization
+  * Request:
+
+```python3
+{ merchId: 3 }
+```
+
+  * Response:
+
+```python3
+{ message: "Successfully deleted tour""
+```
