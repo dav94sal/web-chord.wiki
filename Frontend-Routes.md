@@ -47,6 +47,8 @@ This page displays a list of an artists merchandise, as well as a navigation bar
 
 This page displays a logged in artists tour and merch information with options to create, edit, and delete, as well as a navigation bar with logout buttons.
 
+### Manage Site page
+
 * `GET /artists/:artistId/merch`
 * `POST /artists/:artistId/merch`
 * `PATCH /artists/:artistId/merch`
