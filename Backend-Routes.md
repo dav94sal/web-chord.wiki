@@ -47,11 +47,11 @@ This web app uses the following API routes to dynamically update the page to cre
 
 ## Tours
 
-### All Tours
+### All Artist Tours
 
 * A logged in artist can view all of their tours
 
-  * `GET /api/tours`
+  * `GET /api/artists/:artistId/tours/`
 
 ```python3
 {
