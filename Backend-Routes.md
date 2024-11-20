@@ -47,6 +47,21 @@ This web app uses the following API routes to dynamically update the page to cre
 
 ## Tours
 
+### All Tours
+
+* A logged in artist can view all of their tours
+
+  * `GET /api/tours`
+
+```python3
+{
+  tours: [
+    { name: "Still kickin' Tour", artistName: "Santana" }
+    { name: "Spring 2025", artistName: "Burrell" }
+  [
+}
+```
+
 ### One Tour
 
 * A user can view all shows in a tour
