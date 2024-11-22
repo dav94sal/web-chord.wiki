@@ -51,7 +51,8 @@ This web app uses the following API routes to dynamically update the page to cre
 
 * A logged in artist can view all of their tours
 
-  * `GET /api/artists/:artistId/tours/`
+  * `GET /api/tours/:tourId/dates`
+  * Requires authentication / authorization
 
 ```python3
 {
@@ -66,7 +67,8 @@ This web app uses the following API routes to dynamically update the page to cre
 
 * A user can view all shows in a tour
 
-  * `GET /api/tours/:tourId/dates`
+  * `GET /api/artists/:artistId/tours/`
+  * Includes all shows
 
 ```python3
 {
