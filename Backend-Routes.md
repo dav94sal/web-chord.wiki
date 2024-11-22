@@ -55,8 +55,8 @@ This web app uses the following API routes to dynamically update the page to cre
 ```python3
 {
   artists: [
-    { id: 1, artist_name: "Santana", imgUrl: "img.url" }
-    { id: 2, artist_name: "Burrell", imgUrl: "img2.url" }
+    { id: 1, artistName: "Santana", imgUrl: "img.url" }
+    { id: 2, artistName: "Burrell", imgUrl: "img2.url" }
   [
 }
 ```
