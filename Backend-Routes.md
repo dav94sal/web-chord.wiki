@@ -67,7 +67,7 @@ This web app uses the following API routes to dynamically update the page to cre
 
 * A user can view all shows in a tour
 
-  * `GET /api/artists/:artistId/tours/`
+  * `GET /api/artists/:artistId/tours/:tourId`
   * Includes all shows
 
 ```python3
