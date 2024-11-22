@@ -79,11 +79,11 @@ This web app uses the following API routes to dynamically update the page to cre
 }
 ```
 
-### One Tour
+### Latest Tour
 
-* A user can view all shows in a tour
+* A user can view all shows in an artists most recent tour
 
-  * `GET /api/artists/:artistId/tours/:tourId`
+  * `GET /api/artists/:artistId/latest-tour/`
   * Includes all shows
 
 ```python3
