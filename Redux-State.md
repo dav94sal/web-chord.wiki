@@ -16,22 +16,20 @@
    artists: {
       1: {
          id: 1,
-         artistName: "Demo Rock"
+         artistName: "Demo Rock",
+         imgUrl: "img.url"
       },
       2: {
          id: 2,
-         title: "Groceries",
-         description: "Things I've eaten and need more of",
-         todo_item_ids: [5, 6, 7, 8]
-      }
+         artistName: "Santana",
+         imgUrl: "img2.url"
+      },
    },
    tours: {
       1: {
          id: 1,
-         title: "Kitchen counters",
-         description: "disinfect and rinse",
-         complete: false,
-         todolist_id: 1
+         "name": "Still Kickin' Tour",
+         "artistId": 2,
       }
    },
    merch: {
