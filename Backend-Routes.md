@@ -45,6 +45,22 @@ This web app uses the following API routes to dynamically update the page to cre
 { message: "Successfully logged out" }
 ```
 
+## Artists
+
+## All Artists
+
+* A user can view a list of all artists
+  * `GET /api/artists/`
+
+```python3
+{
+  artists: [
+    { id: 1, artist_name: "Santana", url: "img.url" }
+    { id: 2, artist_name: "Burrell", url: "img2.url" }
+  [
+}
+```
+
 ## Tours
 
 ### All Artist Tours
