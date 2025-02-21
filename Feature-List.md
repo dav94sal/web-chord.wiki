@@ -20,8 +20,3 @@ Web Chord is a website for musicians to create a webpage and share tour and merc
 
 * Users can view an artists merchandise info
 * Logged in artists can add, edit, and delete their merchandise
-
-## 4. Bonus Features
-
-* Users can communicate with each other through messaging
-* Fan profile
